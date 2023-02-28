@@ -12,3 +12,5 @@ a.	To edit the space between the picture and the date/time, select and highlight
 8.	Highlight the first letter in the company name and increase the font size to about four or five times the Font size of the rest of the text.
 9.	Crop logo borders as needed to bring text closer to logo.
 a.	Put cursor in space between date/time and logo and press “Backspace” on the keyboard as much as needed to bring the date/time one line below the logo.
+
+# ![Slide1](https://user-images.githubusercontent.com/57124428/221756395-f721ec45-ad14-4abe-b2e3-af832bd3af36.PNG)
