@@ -6,11 +6,14 @@ Welcome to the Microsoft-Word-2007-Guide wiki!
 3. [Instructions](#Instructions)
 
 # Overview
-This guide will instruct you how to create a customizable company letterhead in Microsoft Word 2007.  After reading this guide, you will know how to insert and format an image to serve as a company logo, as well as edit the company name, address, and letter date to the appearance desired.  This operation will allow you to add a personalized touch to all correspondence you send from your company.
+This guide will instruct you how to create a customizable company letterhead in Microsoft Word 2007 on the Windows 10 operating system.  After reading this guide, you will know how to insert and format an image to serve as a company logo, as well as edit the company name, address, and letter date to the appearance desired.  This operation will allow you to add a personalized touch to all correspondence you send from your company.
 
 # Prerequisites
+You must have Microsoft Word 2007 downloaded to your hard drive prior to conducting this operation.  If you have a more recent version of Microsoft Word, the instruction order will generally remain the same.  However, some of the tabs, groups, and options may be in different locations on the Word toolbar. 
 
+# Instructions
 1.	Download the logo or picture to be used as a letterhead into the preferred computer folder.
+# ![Image 1](https://user-images.githubusercontent.com/57124428/222925526-b16cf38e-55fa-4ae5-aaf4-db5b65657bd7.jpg)
 2.	From the Word Insert tab, select Picture.  Navigate to the folder containing your logo.  Select the logo and click Insert.
 3.	Select the logo image in Word.  From the Word Format tab, select Text Wrapping and choose the Square text wrapping option.
 4.	Enter the company name.
@@ -22,4 +25,3 @@ a.	To edit the space between the picture and the date/time, select and highlight
 9.	Crop logo borders as needed to bring text closer to logo.
 a.	Put cursor in space between date/time and logo and press “Backspace” on the keyboard as much as needed to bring the date/time one line below the logo.
 
-# ![Image 1](https://user-images.githubusercontent.com/57124428/222925526-b16cf38e-55fa-4ae5-aaf4-db5b65657bd7.jpg)
