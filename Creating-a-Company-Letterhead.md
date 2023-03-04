@@ -1,4 +1,4 @@
-Welcome to the Microsoft-Word-2007-Guide wiki!
+Welcome to my guide on how to create a company letterhead!
 
 # Table of Contents 
 1. [Overview](#Overview) 
