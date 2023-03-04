@@ -6,8 +6,9 @@ Welcome to the Microsoft-Word-2007-Guide wiki!
 3. [Instructions](#Instructions)
 
 # Overview
-## overview
-### -overview
+This guide will instruct you how to create a customizable company letterhead in Microsoft Word 2007.  After reading this guide, you will know how to insert and format an image to serve as a company logo, as well as edit the company name, address, and letter date to the appearance desired.  This operation will allow you to add a personalized touch to all correspondence you send from your company.
+
+# Prerequisites
 
 1.	Download the logo or picture to be used as a letterhead into the preferred computer folder.
 2.	From the Word Insert tab, select Picture.  Navigate to the folder containing your logo.  Select the logo and click Insert.
