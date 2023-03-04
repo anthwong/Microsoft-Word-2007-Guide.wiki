@@ -13,7 +13,17 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 # Instructions
 1.	From the Word Page Layout tab, click the Size button drop-down menu and select More Paper Sizes.
+
+
+
+***
+
 2.	Enter a width size of 5.5 inches and a height size of 8.5 inches, then click “Ok”.
+
+
+***
+
+
 3.	From the Word Page Layout tab, click the Margins button drop-down menu and select Custom Margins.  This brings up a Page Setup dialog box.
 4.	While in the Page Setup dialog box, select the Margins button.
 5.	Enter margins: Top = 1, Bottom = 1, Left = 0.5, Right = 0.5, Gutter = 0.3, and Gutter Position = Left.
