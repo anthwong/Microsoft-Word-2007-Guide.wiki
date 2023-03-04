@@ -12,3 +12,22 @@ This guide will instruct you how to create a custom book format in Microsoft Wor
 You must have Microsoft Word 2007 downloaded to your hard drive prior to conducting this operation.  If you have a more recent version of Microsoft Word, the instruction order will generally remain the same.  However, some of the tabs, groups, and options may be in different locations on the Word toolbar. 
 
 # Instructions
+1.	From the Word Page Layout tab, click the Size button drop-down menu and select More Paper Sizes.
+2.	Enter a width size of 5.5 inches and a height size of 8.5 inches, then click “Ok”.
+3.	From the Word Page Layout tab, click the Margins button drop-down menu and select Custom Margins.  This brings up a Page Setup dialog box.
+4.	While in the Page Setup dialog box, select the Margins button.
+5.	Enter margins: Top = 1, Bottom = 1, Left = 0.5, Right = 0.5, Gutter = 0.3, and Gutter Position = Left.
+6.	For Orientation, select Portrait.
+7.	In the Pages panel (Pages > Multiple Pages) select Normal from the drop-down menu.
+8.	After all settings for the Margins Page Setup dialog box have been entered, click “Ok.”
+9.	From the Word Home tab, in the Paragraph group, select the Line Spacing button.
+10.	In the Line Spacing drop-down menu, select Line Spacing Options.
+11.	In the General panel, select Alignment = Justified and Outline Level = Body Text.
+12.	In the Indentation panel, select Left = 0, Right = 0, Special = First Line, By = 0.25.
+13.	In the Spacing panel, select Before = 0, After = 0, Line Spacing = Multiple, At = 1.25.  
+14.	After all settings for the Line Spacing Options dialog box have been entered, click “Ok”.
+15.	Insert a paragraph of generic text.  From the Word Home tab, select the preferred text style from the Style group.
+16.	From the Word Insert tab, click the Header button and select the preferred style of header from the drop-down menu.  Enter the header text.  Close the header.
+17.	From the Word Insert tab, click the Footer button and select the preferred style of footer from the drop-down menu.  Enter the footer text, if applicable.  Close the footer.
+18.	To alternate the page numbers, click the Footer button again and click Edit Footer.  Under the Word Design tab that opens, check on the Different Odd & Even Pages checkbox in the Options group.
+19.	Put the cursor at the end of the generic text and press Enter on the keyboard to make a new paragraph break.  From the Word Insert tab, select the Page Break button to insert a page break, then repeat steps 17 and 18 above to add footers to the even numbered pages.  The pages should now increase in increments of one page number per page.
