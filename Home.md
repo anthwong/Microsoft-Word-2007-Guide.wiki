@@ -1,5 +1,9 @@
 Welcome to the Microsoft-Word-2007-Guide wiki!
 
+# Table of Contents 
+1. [Overview](#Overview) 
+2. [Prerequisites](#Prerequisites) 
+
 
 1.	Download the logo or picture to be used as a letterhead into the preferred computer folder.
 2.	From the Word Insert tab, select Picture.  Navigate to the folder containing your logo.  Select the logo and click Insert.
