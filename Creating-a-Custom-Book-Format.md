@@ -54,11 +54,15 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 9.	From the Word Home tab, in the Paragraph group, select the Line Spacing button.
 
+![Slide7](https://user-images.githubusercontent.com/57124428/234473902-1a1d45f6-c99c-4629-b064-e9cf2acf4df1.JPG)
+
 ***
 
 
 
 10.	In the Line Spacing drop-down menu, select Line Spacing Options.
+
+![Slide8](https://user-images.githubusercontent.com/57124428/234473953-47207422-f71a-4925-8810-2d4a2d6f246c.JPG)
 
 ***
 
@@ -66,23 +70,13 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 11.	In the General panel, select Alignment = Justified and Outline Level = Body Text.
 
-***
-
-
-
 12.	In the Indentation panel, select Left = 0, Right = 0, Special = First Line, By = 0.25.
-
-***
-
-
 
 13.	In the Spacing panel, select Before = 0, After = 0, Line Spacing = Multiple, At = 1.25.
 
-***
-
-
-  
 14.	After all settings for the Line Spacing Options dialog box have been entered, click “Ok”.
+
+![Slide9](https://user-images.githubusercontent.com/57124428/234474021-af8c1271-baaa-4c7e-bb7e-e4eb3c09643f.JPG)
 
 ***
 
