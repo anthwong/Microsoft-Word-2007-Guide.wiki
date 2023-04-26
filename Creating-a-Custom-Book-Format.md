@@ -105,6 +105,7 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 ![Slide15](https://user-images.githubusercontent.com/57124428/234474686-14edb101-1605-4e71-b7b1-6c06eb3ade08.JPG)
 ![Slide16](https://user-images.githubusercontent.com/57124428/234474690-4ae80750-9401-4deb-8315-c1f8c4995ce8.JPG)
+![Slide19](https://user-images.githubusercontent.com/57124428/234476152-d253251b-3413-41b3-8959-4c3de48fde3b.JPG)
 
 ***
 
@@ -122,3 +123,6 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 
 19.	Put the cursor at the end of the generic text and press Enter on the keyboard to make a new paragraph break.  From the Word Insert tab, select the Page Break button to insert a page break, then repeat steps 17 and 18 above to add footers to the even numbered pages.  The pages should now increase in increments of one page number per page.
+
+![Slide20](https://user-images.githubusercontent.com/57124428/234476156-bfc1a50c-387c-41a0-81c0-87e55767bfdd.JPG)
+![Slide22](https://user-images.githubusercontent.com/57124428/234476158-6b941e67-623e-409d-bda2-5ec3a1932185.JPG)
