@@ -66,5 +66,7 @@ a.	To edit the space between the picture and the date/time, select and highlight
 ***
 
 9.	Crop logo borders as needed to bring text closer to logo.
+
+
 a.	Put cursor in space between date/time and logo and press *Backspace* on the keyboard as much as needed to bring the date/time one line below the logo.
 
