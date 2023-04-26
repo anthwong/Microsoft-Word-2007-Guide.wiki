@@ -12,7 +12,7 @@ This guide will instruct you how to create a custom book format in Microsoft Wor
 You must have Microsoft Word 2007 downloaded to your hard drive prior to conducting this operation.  If you have a more recent version of Microsoft Word, the instruction order will generally remain the same.  However, some of the tabs, groups, and options may be in different locations on the Word toolbar. 
 
 # Instructions
-1.	From the Word Page Layout tab, click the Size button drop-down menu and select More Paper Sizes.
+1.	From the `Word Page Layout` tab, click the `Size` button drop-down menu and select `More Paper Sizes`.
 
 ![Slide1](https://user-images.githubusercontent.com/57124428/234472054-fbc0a822-91e5-4898-a06a-c2b92d8a1efa.JPG)
 
@@ -20,14 +20,14 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 ***
 
-2.	Enter a width size of 5.5 inches and a height size of 8.5 inches, then click “Ok”.
+2.	Enter a **width size** of **5.5 inches** and a **height size** of **8.5 inches**, then click *Ok*.
 
 ![Slide3](https://user-images.githubusercontent.com/57124428/234472230-ecd34f49-3225-4f9e-8bf6-0cbf87132923.JPG)
 
 ***
 
 
-3.	From the Word Page Layout tab, click the Margins button drop-down menu and select Custom Margins.  This brings up a Page Setup dialog box.
+3.	From the `Word Page Layout tab`, click the `Margins` button drop-down menu and select `Custom Margins`.  This brings up a `Page Setup` dialog box.
 
 ![Slide4](https://user-images.githubusercontent.com/57124428/234473002-fa384fbc-0fe1-4005-8e94-4c8229dae864.JPG)
 ![Slide5](https://user-images.githubusercontent.com/57124428/234473221-7617b2a1-f7ec-45d3-ab45-d6e323d41282.JPG)
@@ -36,9 +36,9 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 
 
-4.	While in the Page Setup dialog box, select the Margins button.
+4.	While in the `Page Setup` dialog box, select the `Margins` button.
 
-5.	Enter margins: Top = 1, Bottom = 1, Left = 0.5, Right = 0.5, Gutter = 0.3, and Gutter Position = Left.
+5.	Enter margins: **Top = 1, Bottom = 1, Left = 0.5, Right = 0.5, Gutter = 0.3, and Gutter Position = Left**.
 
 6.	For Orientation, select Portrait.
 
