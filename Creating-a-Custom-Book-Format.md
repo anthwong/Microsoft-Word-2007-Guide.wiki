@@ -103,13 +103,16 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 17.	From the Word Insert tab, click the Footer button and select the preferred style of footer from the drop-down menu.  Enter the footer text, if applicable.  Close the footer.
 
-
+![Slide15](https://user-images.githubusercontent.com/57124428/234474686-14edb101-1605-4e71-b7b1-6c06eb3ade08.JPG)
+![Slide16](https://user-images.githubusercontent.com/57124428/234474690-4ae80750-9401-4deb-8315-c1f8c4995ce8.JPG)
 
 ***
 
 
 
 18.	To alternate the page numbers, click the Footer button again and click Edit Footer.  Under the Word Design tab that opens, check on the Different Odd & Even Pages checkbox in the Options group.
+
+![Slide17](https://user-images.githubusercontent.com/57124428/234474691-a867762e-7caa-4a75-93a5-7d65b2ff1c7e.JPG)
 
 ***
 
