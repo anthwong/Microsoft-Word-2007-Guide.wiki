@@ -84,17 +84,26 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 15.	Insert a paragraph of generic text.  From the Word Home tab, select the preferred text style from the Style group.
 
+![Slide10](https://user-images.githubusercontent.com/57124428/234474104-b3ed75af-18c1-4ba1-89dc-ea3fa90c687a.JPG)
+
 ***
 
 
 
 16.	From the Word Insert tab, click the Header button and select the preferred style of header from the drop-down menu.  Enter the header text.  Close the header.
 
+![Slide11](https://user-images.githubusercontent.com/57124428/234474175-a38fdeed-cd54-4ce7-837e-a288e2326285.JPG)
+![Slide12](https://user-images.githubusercontent.com/57124428/234474318-9c08eb70-6c1d-4f94-be22-b45a6a6cadd8.JPG)
+![Slide13](https://user-images.githubusercontent.com/57124428/234474324-9f032d92-dd7e-4220-8ebd-dc2dcc90f23c.JPG)
+![Slide14](https://user-images.githubusercontent.com/57124428/234474329-df1f5dcd-f9dc-4b60-ab07-b75babf686fa.JPG)
+
 ***
 
 
 
 17.	From the Word Insert tab, click the Footer button and select the preferred style of footer from the drop-down menu.  Enter the footer text, if applicable.  Close the footer.
+
+
 
 ***
 
