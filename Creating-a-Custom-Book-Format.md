@@ -40,25 +40,13 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 5.	Enter margins: Top = 1, Bottom = 1, Left = 0.5, Right = 0.5, Gutter = 0.3, and Gutter Position = Left.
 
-![Slide6](https://user-images.githubusercontent.com/57124428/234473406-fc349ff6-269b-4344-8563-d25cfec71934.JPG)
-
-***
-
-
-
 6.	For Orientation, select Portrait.
-
-***
-
-
 
 7.	In the Pages panel (Pages > Multiple Pages) select Normal from the drop-down menu.
 
-***
-
-
-
 8.	After all settings for the Margins Page Setup dialog box have been entered, click “Ok.”
+
+![Slide6](https://user-images.githubusercontent.com/57124428/234473406-fc349ff6-269b-4344-8563-d25cfec71934.JPG)
 
 ***
 
