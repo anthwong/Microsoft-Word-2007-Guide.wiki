@@ -113,6 +113,7 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 18.	To alternate the page numbers, click the Footer button again and click Edit Footer.  Under the Word Design tab that opens, check on the Different Odd & Even Pages checkbox in the Options group.
 
 ![Slide17](https://user-images.githubusercontent.com/57124428/234474691-a867762e-7caa-4a75-93a5-7d65b2ff1c7e.JPG)
+![Slide18](https://user-images.githubusercontent.com/57124428/234474782-b6ca7b94-f620-4f1a-8bfd-8e43c9803caa.JPG)
 
 ***
 
