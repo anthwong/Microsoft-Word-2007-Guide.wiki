@@ -36,6 +36,8 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 ***
 
 4.	Enter the company name.  Put the cursor at the end of the company name and press *Enter* on the keyboard.  Enter the Company address.  Press the *Enter* key on the keyboard until the cursor is one line below the picture and aligned to the left.
+
+
 a.	To edit the space between the picture and the date/time, select and highlight the space between the picture and the date/time, then from the Word Home tab, select the `Line Spacing` button and from the dropdown list select *Remove Space After Paragraph*.
 
 ![Slide7](https://user-images.githubusercontent.com/57124428/222930700-539ae489-274a-4a60-9e21-8be06cf65a3e.JPG)
