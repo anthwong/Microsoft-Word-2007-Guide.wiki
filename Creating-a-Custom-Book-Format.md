@@ -16,6 +16,8 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 ![Slide1](https://user-images.githubusercontent.com/57124428/234472054-fbc0a822-91e5-4898-a06a-c2b92d8a1efa.JPG)
 
+![Slide2](https://user-images.githubusercontent.com/57124428/234472724-260437b2-6da9-4775-9f06-7744d071df20.JPG)
+
 ***
 
 2.	Enter a width size of 5.5 inches and a height size of 8.5 inches, then click “Ok”.
@@ -27,13 +29,14 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 3.	From the Word Page Layout tab, click the Margins button drop-down menu and select Custom Margins.  This brings up a Page Setup dialog box.
 
-![Slide2](https://user-images.githubusercontent.com/57124428/234472724-260437b2-6da9-4775-9f06-7744d071df20.JPG)
+![Slide4](https://user-images.githubusercontent.com/57124428/234473002-fa384fbc-0fe1-4005-8e94-4c8229dae864.JPG)
 
 ***
 
 
 
 4.	While in the Page Setup dialog box, select the Margins button.
+
 
 ***
 
