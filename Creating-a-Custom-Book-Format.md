@@ -30,6 +30,7 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 3.	From the Word Page Layout tab, click the Margins button drop-down menu and select Custom Margins.  This brings up a Page Setup dialog box.
 
 ![Slide4](https://user-images.githubusercontent.com/57124428/234473002-fa384fbc-0fe1-4005-8e94-4c8229dae864.JPG)
+![Slide5](https://user-images.githubusercontent.com/57124428/234473221-7617b2a1-f7ec-45d3-ab45-d6e323d41282.JPG)
 
 ***
 
@@ -37,12 +38,9 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 4.	While in the Page Setup dialog box, select the Margins button.
 
-
-***
-
-
-
 5.	Enter margins: Top = 1, Bottom = 1, Left = 0.5, Right = 0.5, Gutter = 0.3, and Gutter Position = Left.
+
+![Slide6](https://user-images.githubusercontent.com/57124428/234473406-fc349ff6-269b-4344-8563-d25cfec71934.JPG)
 
 ***
 
