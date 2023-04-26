@@ -27,6 +27,8 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 3.	From the Word Page Layout tab, click the Margins button drop-down menu and select Custom Margins.  This brings up a Page Setup dialog box.
 
+![Slide2](https://user-images.githubusercontent.com/57124428/234472724-260437b2-6da9-4775-9f06-7744d071df20.JPG)
+
 ***
 
 
