@@ -20,7 +20,7 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
  
 ***
 
-2.	From the Word `Insert` tab, select `Picture`.  Navigate to the folder containing your logo.  Select the logo and click Insert.
+2.	From the Word `Insert` tab, select `Picture`.  Navigate to the folder containing your logo.  Select the logo and click `Insert`.
 
 ![Slide3](https://user-images.githubusercontent.com/57124428/222930640-7503d01b-4871-4ae1-b4b3-9db6658d1239.JPG)
 
@@ -44,7 +44,7 @@ a.	To edit the space between the picture and the date/time, select and highlight
 
 ***
 
-6.	From the Insert tab, click the `Date & Time` button in the `Text` category.  Choose the preferred date/time format in the pop-up dialog box.  Check on the *Update automatically* checkbox.  Click  *Ok*.
+6.	From the `Insert` tab, click the `Date & Time` button in the `Text` category.  Choose the preferred date/time format in the pop-up dialog box.  Check on the *Update automatically* checkbox.  Click  *Ok*.
 
 ![Slide9](https://user-images.githubusercontent.com/57124428/222930847-e1895a72-cf7f-4db6-96e9-7af87c609696.JPG)
 
