@@ -14,12 +14,13 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 # Instructions
 1.	From the Word Page Layout tab, click the Size button drop-down menu and select More Paper Sizes.
 
-
+![Slide1](https://user-images.githubusercontent.com/57124428/234472054-fbc0a822-91e5-4898-a06a-c2b92d8a1efa.JPG)
 
 ***
 
 2.	Enter a width size of 5.5 inches and a height size of 8.5 inches, then click “Ok”.
 
+![Slide3](https://user-images.githubusercontent.com/57124428/234472230-ecd34f49-3225-4f9e-8bf6-0cbf87132923.JPG)
 
 ***
 
