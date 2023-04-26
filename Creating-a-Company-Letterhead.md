@@ -13,13 +13,14 @@ You must have Microsoft Word 2007 downloaded to your hard drive prior to conduct
 
 # Instructions
 1.	Download the logo or picture to be used as a letterhead into the preferred computer folder.
+
 ![Slide1](https://user-images.githubusercontent.com/57124428/222930249-b48d6ca1-c645-4995-b55c-7622ec6f575a.JPG)
   
 ![Slide2](https://user-images.githubusercontent.com/57124428/222930225-0233b1ce-96f1-48b8-91dd-5acfec7556f0.JPG)  
  
 ***
 
-2.	From the Word Insert tab, select Picture.  Navigate to the folder containing your logo.  Select the logo and click Insert.
+2.	From the Word `Insert` tab, select `Picture`.  Navigate to the folder containing your logo.  Select the logo and click Insert.
 
 ![Slide3](https://user-images.githubusercontent.com/57124428/222930640-7503d01b-4871-4ae1-b4b3-9db6658d1239.JPG)
 
